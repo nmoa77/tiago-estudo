@@ -500,6 +500,47 @@ nav#nav button span{
  nav#nav button span{font-size:clamp(10px,2.4vw,14px)!important;letter-spacing:0!important}
 }
 @media(prefers-reduced-motion:reduce){nav#nav button::before{transition:none!important}}
+
+/* Correção de contraste e legibilidade — Vice City */
+:root{--readable-main:#fff8f4;--readable-muted:#d8d0df;--readable-accent:#ffbbd5}
+main#root,main#root .card,main#root .metric,main#root .mission-card,main#root .game-list-item,
+main#root .game-details,main#root .approval-panel,main#root .login-box{color:var(--readable-main)!important}
+main#root .card.hero,main#root .card.game-hero,main#root .game-hero{
+ background:linear-gradient(115deg,#34223f 0%,#282039 65%,#32233f 100%)!important;
+ border:1px solid #9c668f!important;
+ border-left:5px solid #ff7caf!important;
+ color:var(--readable-main)!important
+}
+main#root .card.hero h1,main#root .card.hero h2,main#root .card.hero h3,
+main#root .game-hero h2,main#root .game-hero b,main#root .game-hero strong{color:#fff8f4!important}
+main#root .card.hero p,main#root .game-hero p,main#root .game-hero small{
+ color:#eee0eb!important;opacity:1!important
+}
+main#root .card.hero .game-overline{color:#ffb5d3!important}
+main#root .card.hero .pill{background:#ff96bc!important;color:#231628!important;border-color:#ff96bc!important}
+main#root .mission-card,main#root .game-list-item{background:#211b31!important;color:#fff8f4!important}
+main#root .mission-card b,main#root .mission-card strong,main#root .mission-card .grow b,
+main#root .game-list-item b,main#root .game-list-item .grow b,
+main#root .item b,main#root .row strong{color:#fff8f4!important;opacity:1!important}
+main#root .mission-card small,main#root .mission-card .grow small,
+main#root .game-list-item small,main#root .game-list-item .grow small,
+main#root .item small,main#root .note,main#root .muted{color:#d8d0df!important;opacity:1!important}
+main#root .mission-card.mission-done{background:#183d39!important;border-color:#57ad91!important}
+main#root .game-list-item.completed b{color:#bfc7cb!important}
+main#root .player-card .player-rank,main#root .player-card .player-summary,
+main#root .player-card .player-summary span{color:#fff5ee!important}
+main#root .game-heading p,main#root .game-heading small{color:#d8d0df!important}
+main#root .game-overline{color:#ffadd0!important}
+main#root .card .row h2,main#root .card h2,main#root .card h3{color:#fff8f4!important}
+main#root .game-counter,main#root .pill,main#root .tag{color:#ffe7db!important}
+main#root .verification-status.pending{color:#ffcf88!important}
+main#root .verification-status.verified{color:#9df2c9!important}
+main#root .grade-result{color:#a7f4cb!important}
+main#root .metric strong,main#root .reward-panel strong{color:#ffd69d!important}
+main#root input::placeholder,main#root textarea::placeholder{color:#aca0bd!important;opacity:1}
+main#root select option{background:#211b31;color:#fff8f4}
+main#root .mission-mail-status,main#root .game-tip,main#root .offday,
+main#root .empty,main#root .grade-form{color:#fff0e9!important}
 </style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet"></head><body><nav id="nav" aria-label="Navegação principal"></nav><div class="banner-wrap"><section class="supporter-banner" aria-label="Cidade tropical ao pôr do sol"><div class="banner-text"><span class="banner-kicker">VICE CITY · 9.º D</span><strong>MISSÃO<br>TIAGO</strong><span class="pixel-subtitle">A CIDADE É TUA. CUMPRE A MISSÃO.</span></div><div class="banner-hud" id="bannerHud" aria-label="Nível e experiência"></div></section></div><main id="root"></main><script>
 const KEY='missao_tiago_v1',subjects=['Matemática','Português','Inglês','Francês','História','Geografia','Ciências Naturais','Físico-Química','Educação Física','Outra'],week=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
 const lessons={1:[['09:00–18:10','Aulas']],2:[['13:15–18:10','Aulas']],3:[['13:15–17:10','Aulas']],4:[['13:15–18:10','Aulas']],5:[['09:00–18:10','Aulas']]};
