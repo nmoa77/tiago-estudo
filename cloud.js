@@ -41,8 +41,8 @@ function cloudReviewPanel(){
 if(window.cloudRole!=='admin')return '';
 const pending=[];
 Object.entries(data.days||{}).sort((a,b)=>b[0].localeCompare(a[0])).forEach(([date,d])=>{
-if(d?.checked&&!d?.verifiedChecked)pending.push({scope:'day',date,field:'checked',label:'Verificar missões',sub:date});
-if(d?.started&&!d?.verifiedStarted)pending.push({scope:'day',date,field:'started',label:'Entrar em jogo',sub:date});
+if(d?.checked&&!d?.verifiedChecked)pending.push({scope:'day',date,field:'checked',label:'Consultar o radar',sub:date});
+if(d?.started&&!d?.verifiedStarted)pending.push({scope:'day',date,field:'started',label:'Iniciar a missão',sub:date});
 });
 (data.tasks||[]).filter(t=>t.done&&!t.verified).forEach(t=>pending.push({scope:'task',id:t.id,label:t.title||'TPC',sub:t.subject||''}));
 const pendingHTML=pending.map(x=>'<div class="approval-entry"><div class="grow"><b>'+escapeHTML(x.label)+'</b><small>'+escapeHTML(x.sub)+'</small></div><div class="approval-buttons"><button type="button" class="tiny" onclick=\'cloudReview('+JSON.stringify(x.scope)+','+JSON.stringify(x.scope==='day'?x.date:x.id)+','+JSON.stringify(x.field||'')+',"approve")\'>✓ Validar</button><button type="button" class="secondary tiny" onclick=\'cloudReview('+JSON.stringify(x.scope)+','+JSON.stringify(x.scope==='day'?x.date:x.id)+','+JSON.stringify(x.field||'')+',"reject")\'>Rejeitar</button></div></div>').join('');
