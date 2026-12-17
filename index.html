@@ -406,7 +406,101 @@ input[type=checkbox]{accent-color:#ff9ab7!important}
 /* Identidade textual Vice City: navegação curta para telemóvel */
 nav#nav button span{font-size:clamp(10px,1.35vw,13px)!important;letter-spacing:.025em!important}
 @media(max-width:440px){nav#nav button span{font-size:10px!important}}
-</style></head><body><nav id="nav" aria-label="Navegação principal"></nav><div class="banner-wrap"><section class="supporter-banner" aria-label="Cidade tropical ao pôr do sol"><div class="banner-text"><span class="banner-kicker">VICE CITY · 9.º D</span><strong>MISSÃO<br>TIAGO</strong><span class="pixel-subtitle">A CIDADE É TUA. CUMPRE A MISSÃO.</span></div><div class="banner-hud" id="bannerHud" aria-label="Nível e experiência"></div></section></div><main id="root"></main><script>
+
+/* Arte original Vice City — imagens aprovadas */
+body{
+ background-color:#110c21!important;
+ background-image:linear-gradient(180deg,#100b1f 0%,rgba(16,11,31,.94) 20%,rgba(16,11,31,.95) 100%),url("https://videocdn.pollo.ai/web-cdn/pollo/production/cmxgkhbro2wpaac6fw9jl6su8/mcp-file/1797506625506-378f11fe-50cc-42ae-b36f-890783d4c9b8.png")!important;
+ background-position:center top!important;
+ background-size:cover!important;
+ background-attachment:fixed!important;
+}
+.supporter-banner{
+ min-height:clamp(280px,32vw,545px)!important;
+ background-image:url("https://videocdn.pollo.ai/web-cdn/pollo/production/cmxgkhbro2wpaac6fw9jl6su8/mcp-file/1797506601819-4b2f7073-1dc4-4fac-b78c-bc00c96399fd.png")!important;
+ background-position:center center!important;
+ background-size:cover!important;
+ background-repeat:no-repeat!important;
+ border-bottom:3px solid #fc5dbc!important;
+ box-shadow:0 12px 40px #09041270!important;
+ image-rendering:auto!important;
+}
+.supporter-banner::before{content:none!important;display:none!important}
+.supporter-banner .banner-text{display:none!important}
+.supporter-banner .banner-hud{
+ position:absolute!important;
+ z-index:2!important;
+ right:clamp(12px,3vw,46px)!important;
+ bottom:12px!important;
+ top:auto!important;
+ width:clamp(148px,19vw,225px)!important;
+ min-width:0!important;
+ padding:9px 12px!important;
+ background:#0f0b22d9!important;
+ backdrop-filter:blur(8px);
+ border:1px solid #ff8ac6a0!important;
+ box-shadow:0 6px 23px #09051388!important;
+}
+.banner-hud>span{font-size:clamp(13px,1.5vw,19px)!important}
+.banner-hud small{font-size:11px!important}
+nav#nav{margin:-18px auto 16px!important;gap:8px!important;max-width:970px!important;width:calc(100% - 24px)!important}
+nav#nav button,nav#nav button.active{
+ padding:10px 6px!important;
+ min-height:125px!important;
+ gap:3px!important;
+ border-radius:14px!important;
+ background:linear-gradient(180deg,#24152f,#140f26)!important;
+ border:1px solid #b6449e88!important;
+ box-shadow:inset 0 0 0 1px #ff8dc71b,0 6px 19px #090413aa!important;
+}
+nav#nav button.active{
+ background:linear-gradient(180deg,#633058,#26142f)!important;
+ border-color:#ff8bbc!important;
+ box-shadow:0 0 18px #ed4ca455,inset 0 0 0 1px #ff9ad4a0!important;
+}
+nav#nav button svg{display:none!important}
+nav#nav button::before{
+ content:"";display:block;width:79px;height:79px;
+ flex:0 0 auto;background-repeat:no-repeat;
+ background-size:contain;background-position:center;
+ filter:drop-shadow(0 3px 7px #09051555);
+ transition:transform .18s ease;
+}
+nav#nav button:hover::before{transform:translateY(-3px) scale(1.05)}
+nav#nav button:nth-child(1)::before{background-image:url("https://videocdn.pollo.ai/web-cdn/pollo/production/cmxgkhbro2wpaac6fw9jl6su8/mcp-file/1797506645284-a4eb1101-d3a4-44c5-ac78-cbb2cf23c622.png")}
+nav#nav button:nth-child(2)::before{background-image:url("https://videocdn.pollo.ai/web-cdn/pollo/production/cmxgkhbro2wpaac6fw9jl6su8/mcp-file/1797506648574-ded21ca4-f428-4d91-a568-dcb50c924862.png")}
+nav#nav button:nth-child(3)::before{background-image:url("https://videocdn.pollo.ai/web-cdn/pollo/production/cmxgkhbro2wpaac6fw9jl6su8/mcp-file/1797506652317-52ceabc4-07e4-4788-b10c-ac484ac23b13.png")}
+nav#nav button:nth-child(4)::before{background-image:url("https://videocdn.pollo.ai/web-cdn/pollo/production/cmxgkhbro2wpaac6fw9jl6su8/mcp-file/1797506656138-d00f0a06-4f6d-4bc4-a3df-d2a9e257e447.png")}
+nav#nav button:nth-child(5)::before{background-image:url("https://videocdn.pollo.ai/web-cdn/pollo/production/cmxgkhbro2wpaac6fw9jl6su8/mcp-file/1797506659742-af83633d-4b45-4158-8fa9-c6b20fcc2ec7.png")}
+nav#nav button span{
+ font-family:'Barlow Condensed',system-ui,sans-serif!important;
+ font-size:clamp(13px,1.55vw,18px)!important;
+ font-weight:900!important;
+ letter-spacing:.09em!important;
+ color:#fff1f6!important;
+ text-transform:uppercase!important;
+}
+.game-heading h1,h1,h2,.card h2,.game-hero h2,.login-screen>h1{
+ font-family:'Bebas Neue',Impact,'Arial Narrow',sans-serif!important;
+ font-weight:400!important;letter-spacing:.045em!important;
+}
+.game-heading h1{font-size:clamp(34px,5vw,52px)!important}
+.card h2,.game-hero h2{font-size:clamp(23px,3vw,30px)!important}
+.player-card h2{font-size:clamp(30px,5vw,46px)!important}
+.game-overline{font-family:'Barlow Condensed',system-ui,sans-serif!important;letter-spacing:.12em!important;font-size:13px!important}
+.game-login{margin:20px auto 65px!important}
+@media(max-width:650px){
+ .supporter-banner{min-height:clamp(180px,45vw,320px)!important;padding:0!important;background-position:center!important}
+ .supporter-banner .banner-hud{right:7px!important;bottom:6px!important;padding:5px 8px!important;width:138px!important}
+ .banner-hud>span{font-size:12px!important}
+ .banner-hud small{font-size:9px!important}
+ nav#nav{width:calc(100% - 10px)!important;gap:4px!important;margin:-11px auto 12px!important}
+ nav#nav button,nav#nav button.active{min-height:76px!important;padding:4px 1px!important;gap:0!important;border-radius:8px!important}
+ nav#nav button::before{width:clamp(37px,9vw,57px)!important;height:clamp(37px,9vw,57px)!important}
+ nav#nav button span{font-size:clamp(10px,2.4vw,14px)!important;letter-spacing:0!important}
+}
+@media(prefers-reduced-motion:reduce){nav#nav button::before{transition:none!important}}
+</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet"></head><body><nav id="nav" aria-label="Navegação principal"></nav><div class="banner-wrap"><section class="supporter-banner" aria-label="Cidade tropical ao pôr do sol"><div class="banner-text"><span class="banner-kicker">VICE CITY · 9.º D</span><strong>MISSÃO<br>TIAGO</strong><span class="pixel-subtitle">A CIDADE É TUA. CUMPRE A MISSÃO.</span></div><div class="banner-hud" id="bannerHud" aria-label="Nível e experiência"></div></section></div><main id="root"></main><script>
 const KEY='missao_tiago_v1',subjects=['Matemática','Português','Inglês','Francês','História','Geografia','Ciências Naturais','Físico-Química','Educação Física','Outra'],week=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
 const lessons={1:[['09:00–18:10','Aulas']],2:[['13:15–18:10','Aulas']],3:[['13:15–17:10','Aulas']],4:[['13:15–18:10','Aulas']],5:[['09:00–18:10','Aulas']]};
 const sport={0:[['Manhã','Jogo de futebol']],1:[['19:15–20:30','Treino']],2:[['19:15–20:30','Treino']],5:[['18:00–19:15 / 20:30','Treinos (escalão e escalão acima)']]};
