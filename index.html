@@ -361,7 +361,48 @@ button:not(nav button){font-weight:850!important}
 .game-login .login-box p{font-size:14px!important}
 .game-login .login-box button:not(.admin-icon-button){width:100%}
 @media(max-width:600px){.game-login{margin:15px auto 45px!important}}
-</style></head><body><nav id="nav" aria-label="Navegação principal"></nav><div class="banner-wrap"><section class="supporter-banner" aria-label="Bancada de adeptos do Benfica"><div class="banner-text"><span class="banner-kicker">🎮 JOGO DE ESTUDO · 9.º D</span><strong>MISSÃO<br>TIAGO</strong><span class="pixel-subtitle">RUMO ÀS CONQUISTAS</span></div><div class="banner-hud" id="bannerHud" aria-label="Nível e experiência"></div></section></div><main id="root"></main><script>
+
+/* Vice City — visual original inspirado no ambiente tropical de GTA VI */
+:root{color-scheme:dark;--bg:#100f20;--card:#211c32;--text:#fff4ef;--muted:#c5b9d1;--accent:#ff8caa;--game-ink:#fff4ef;--game-red:#ff8caa;--game-edge:#51415f}
+body{background:#100f20!important;background-image:radial-gradient(ellipse at 85% 0%,#422447 0,transparent 55%)!important;background-size:auto!important;color:#fff4ef!important}
+main#root{width:min(980px,100%)!important;max-width:980px!important}
+h1,h2,h3,.game-heading h1,.card h2,.game-hero h2{font-family:Impact,'Arial Narrow',system-ui,sans-serif!important;color:#fff4ef!important;letter-spacing:.025em!important;text-transform:uppercase!important;font-weight:900!important}
+.game-heading h1{font-size:clamp(28px,5vw,46px)!important;line-height:1.15!important}
+p,small,.note,.muted,label,.game-list-item small,.cloud-toolbar{color:#c5b9d1!important}
+.game-overline{color:#ff9ab7!important;letter-spacing:.16em!important}
+.supporter-banner{position:relative;overflow:hidden;isolation:isolate;min-height:clamp(300px,32vw,460px)!important;background:linear-gradient(90deg,#181326e8 0%,#18132655 55%,transparent),linear-gradient(180deg,#65477d 0%,#e37ba1 45%,#ffc28a 72%,#533d72 100%)!important;border:0!important;box-shadow:none!important;image-rendering:auto!important;align-items:center!important}
+.supporter-banner:before{content:'';position:absolute;inset:0;z-index:-1;background:url("vice-city.svg") center bottom/cover no-repeat;opacity:.95}
+.banner-text strong{font-family:Impact,'Arial Black',system-ui,sans-serif!important;font-size:clamp(56px,9vw,130px)!important;line-height:.83!important;letter-spacing:-.025em!important;color:#fff5e8!important;text-shadow:3px 4px 0 #44243f,0 8px 30px #170f30aa!important;margin:15px 0!important}
+.banner-kicker,.pixel-subtitle{font-family:system-ui,sans-serif!important;background:#20182dbb!important;color:#ffd3b1!important;border:1px solid #ffc5a555!important;box-shadow:none!important;letter-spacing:.15em!important;border-radius:4px!important}
+.banner-hud{background:#171326dd!important;border:1px solid #ffb4ba88!important;outline:0!important;box-shadow:0 12px 32px #160e2b55!important;border-radius:12px!important;color:#ffca9b!important;font-family:system-ui,sans-serif!important}
+.pixel-xp,.level-track,.progress{background:#100e1d!important;border:0!important;box-shadow:none!important;border-radius:20px!important;height:9px!important}
+.pixel-xp i,.level-track span,.progress>span,.player-card .level-track span{background:linear-gradient(90deg,#ff82b1,#ffc68a)!important;border-radius:20px!important}
+nav#nav{gap:8px!important;margin:-28px auto 14px!important}
+nav#nav button,nav#nav button.active{background:#251d36!important;border:1px solid #594461!important;outline:0!important;box-shadow:0 8px 24px #09071466!important;border-radius:10px!important;min-height:88px!important}
+nav#nav button.active{background:linear-gradient(135deg,#a84f83,#673b78)!important;border-color:#ffb1c2!important}
+nav#nav button svg{stroke:#ffd3bb!important;stroke-linecap:round!important;stroke-linejoin:round!important;filter:none!important;width:32px!important;height:32px!important}
+nav#nav button span{font-family:system-ui,sans-serif!important;text-shadow:none!important;font-size:clamp(9px,1.3vw,13px)!important;letter-spacing:.06em!important}
+.card,.metric,.game-hero,.login-box,.game-details,.approval-panel,.reward-panel,.cloud-admin-panel{background:#211c32!important;border:1px solid #51415f!important;outline:0!important;box-shadow:0 8px 24px #08061155!important;border-radius:14px!important;color:#fff4ef!important}
+.game-hero{background:linear-gradient(120deg,#30203d,#211c32)!important;border-left:4px solid #ff9ab7!important}
+.player-card{background:linear-gradient(120deg,#673653,#392b59 70%,#25475a)!important;border:1px solid #ad6d94!important;outline:0!important;box-shadow:0 10px 30px #08061166!important;border-radius:16px!important}
+.player-avatar{background:#21182e!important;border:1px solid #ffc1b4!important;box-shadow:none!important;border-radius:10px!important;transform:none!important}
+.mission-card,.game-list-item,.grade-form,.game-tip,.offday,.empty,.mission-mail-status,.cloud-migration{background:#191629!important;color:#fff4ef!important;border-color:#51415f!important;box-shadow:none!important;border-radius:9px!important}
+.mission-card.mission-done{background:#173a39!important;border-color:#4b9d88!important}
+.mission-number,.game-dot,.game-counter,.pill,.tag{background:#55334f!important;color:#ffd2b5!important;border:1px solid #80546e!important;box-shadow:none!important;border-radius:6px!important}
+.metric strong,.reward-panel strong{color:#ffc68a!important}
+button:not(nav button),button:not(nav button):not(.secondary):not(.danger):not(.tiny){background:linear-gradient(120deg,#ff91b5,#ffc08e)!important;color:#24172d!important;border:0!important;box-shadow:none!important;border-radius:8px!important}
+button.secondary,button.tiny{background:#382b49!important;color:#fff4ef!important;border:1px solid #65516f!important}
+button.danger{background:#713349!important;color:#fff!important}
+input:not([type=checkbox]),select,textarea{background:#151224!important;color:#fff4ef!important;border:1px solid #65516f!important;border-radius:8px!important}
+input[type=checkbox]{accent-color:#ff9ab7!important}
+.game-details summary{background:#30253f!important;color:#fff4ef!important;font-family:system-ui,sans-serif!important}
+.game-details summary:after,.email-login-option summary{color:#ffb0c5!important}
+.verification-status.pending{color:#ffce91!important}.verification-status.verified,.grade-result{color:#91efcb!important;background:#193a37!important}
+.cloud-error{background:#482238!important;color:#ffc3ce!important;border-color:#a45a77!important}
+.admin-icon-button{background:#352941!important;color:#ffd1bb!important;border:1px solid #65516f!important}
+.line,.approval-entry,.boss-entry,.game-list-item,.email-login-option{border-color:#51415f!important}
+@media(max-width:650px){.supporter-banner{min-height:300px!important;padding:24px 18px 48px!important}.banner-text strong{font-size:clamp(52px,13vw,85px)!important}nav#nav{gap:4px!important}nav#nav button,nav#nav button.active{min-height:72px!important}nav#nav button svg{width:26px!important;height:26px!important}}
+</style></head><body><nav id="nav" aria-label="Navegação principal"></nav><div class="banner-wrap"><section class="supporter-banner" aria-label="Cidade tropical ao pôr do sol"><div class="banner-text"><span class="banner-kicker">VICE CITY · 9.º D</span><strong>MISSÃO<br>TIAGO</strong><span class="pixel-subtitle">A CIDADE É TUA. CUMPRE A MISSÃO.</span></div><div class="banner-hud" id="bannerHud" aria-label="Nível e experiência"></div></section></div><main id="root"></main><script>
 const KEY='missao_tiago_v1',subjects=['Matemática','Português','Inglês','Francês','História','Geografia','Ciências Naturais','Físico-Química','Educação Física','Outra'],week=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
 const lessons={1:[['09:00–18:10','Aulas']],2:[['13:15–18:10','Aulas']],3:[['13:15–17:10','Aulas']],4:[['13:15–18:10','Aulas']],5:[['09:00–18:10','Aulas']]};
 const sport={0:[['Manhã','Jogo de futebol']],1:[['19:15–20:30','Treino']],2:[['19:15–20:30','Treino']],5:[['18:00–19:15 / 20:30','Treinos (escalão e escalão acima)']]};
